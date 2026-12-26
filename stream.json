@@ -1,11 +1,11 @@
 {
-  "updatedAt": "26/12/2026, 6:03:37 am",
+  "updatedAt": "26/12/2026, 12:06:36 pm",
   "channels": [
     {
       "id": "ss1h",
       "name": "Star Sports 1 Hindi HD",
       "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd",
-      "cookie": "__hdnea__=st=1798238477~exp=1798260077~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=84bc5b6374251bef28ddd1991b9ba7e53bd7b91468f4be2c0abb2134fec4c6f7",
+      "cookie": "__hdnea__=st=1798252938~exp=1798274538~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=f34a522a653dabd7906668ea14f3d7fd7d84642dfdb9f9df69a5612b8be5907b",
       "keyId": "400131994b445d8c8817202248760fda",
       "key": "2d56cb6f07a75b9aff165d534ae2bfc4",
       "logo": "https://img.media.jio.com/tvpimages/5/6/301982_1749665314605_l_medium.jpg"
@@ -14,25 +14,16 @@
       "id": "ss1",
       "name": "Star Sports 1 HD",
       "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd",
-      "cookie": "__hdnea__=st=1798238477~exp=1798260077~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=8e4a3d29f92f8716769b520ccc9206df109e523da4663f113dec6b876b74e01a",
+      "cookie": "__hdnea__=st=1798252938~exp=1798274538~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=1394d3ad5d5198cace68b0e43a7845c0bc44ff23a02064934b0be43900ecf10a",
       "keyId": "965dc2ddb1d85138ad787999a7f30ca5",
       "key": "859695076e67fe961836b564db6d689c",
       "logo": "https://img.media.jio.com/tvpimages/76/32/301981_1749665664018_l_medium.jpg"
     },
     {
-      "id": "ss1tam",
-      "name": "Star Sports 1 Tamil HD",
-      "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/index.mpd",
-      "cookie": "__hdnea__=st=1779035401~exp=1779057001~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=69451aad52c1e22f88c5457e6869aeed7022ef2828f6741e628dc6d730ec82e1",
-      "keyId": "2272c0bc6b2e5cb090b1f55996e0026c",
-      "key": "943923934de1d5536ab01c67fca8b337",
-      "logo": "https://img.media.jio.com/tvpimages/19/19/302122_1749662923298_l_medium.jpg"
-    },
-    {
       "id": "ss2h",
       "name": "Star Sports 2 Hindi HD",
       "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/index.mpd",
-      "cookie": "__hdnea__=st=1798238499~exp=1798260099~acl=/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/*~hmac=c6ccce95ecc4f2fdec6da42a3e9482e38797f8bf3a9aef80000727597c358926",
+      "cookie": "__hdnea__=st=1798252956~exp=1798274556~acl=/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/*~hmac=bd6707dce5babe1207e0fd8e67ba712c7c9e144cfa5a674f5624726a78fa4f10",
       "keyId": "bd1ea6a1c1fb5dcdb709434e0826bbc0",
       "key": "f57f22cba32739ce7beb1fab3f3d060b",
       "logo": "https://img.media.jio.com/tvpimages/56/36/301229_1742214332015_l_medium.jpg"
@@ -41,19 +32,10 @@
       "id": "ss2",
       "name": "Star Sports 2 HD",
       "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD2_BTS/WDVLive/index.mpd",
-      "cookie": "__hdnea__=st=1798238477~exp=1798260077~acl=/bpk-tv/Star_Sports_HD2_BTS/WDVLive/*~hmac=0ff821725e6bbcbe23b6e1691fb63743d830c19ea41b218d65ad602065454599",
+      "cookie": "__hdnea__=st=1798252938~exp=1798274538~acl=/bpk-tv/Star_Sports_HD2_BTS/WDVLive/*~hmac=8c7d652807eb58d3532e2a45183f9c7c0270ec7dbec5ffa7a708763f6553dcab",
       "keyId": "9457eb90129456fa8ea95e10ba4ac51e",
       "key": "e620a970cea474c491ac78ae71a4d764",
       "logo": "https://img.media.jio.com/tvpimages/41/51/301983_1749666169105_l_medium.jpg"
-    },
-    {
-      "id": "ss2tam",
-      "name": "Star Sports 2 Tamil HD",
-      "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/index.mpd",
-      "cookie": "__hdnea__=st=1779035401~exp=1779057001~acl=/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/*~hmac=d475cacb937aa716b2764263822023ae93ffcb915a7ef2f8501f4c834e326525",
-      "keyId": "dc44fe6251825774b90d58dcfa7d94e0",
-      "key": "63e3ae853f483a86752b5b9e6d61eb20",
-      "logo": "https://img.media.jio.com/tvpimages/50/43/302120_1749664850896_l_medium.jpg"
     },
     {
       "id": "ss2tel",
@@ -68,7 +50,7 @@
       "id": "sony1",
       "name": "Sony Sports 1 HD",
       "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Ten_HD_BTS/WDVLive/index.mpd",
-      "cookie": "__hdnea__=st=1798229470~exp=1798251070~acl=/bpk-tv/SonySportsTen1HDSTB_BTS/WDVLive/*~hmac=bf547571b6ea0c25b7e0c5f819cbd32b5b20174e927f4c6c453513451bc36c15",
+      "cookie": "__hdnea__=st=1798258417~exp=1798280017~acl=/bpk-tv/SonySportsTen1HDSTB_BTS/WDVLive/*~hmac=00ff03f7afe2cfa97a3dcfb124376cedad90331becfcb56f2714796695e7c1d2",
       "keyId": "523acf1f55485476817958a62a3f2ed9",
       "key": "52b3cea435ed25d445f9eae4883c7001",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/shows/2026-04-08/2604083372005.jpg?width=700"
@@ -77,7 +59,7 @@
       "id": "sony3",
       "name": "Sony Sports 3 HD",
       "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Ten3_HD_BTS/WDVLive/index.mpd",
-      "cookie": "__hdnea__=st=1798229470~exp=1798251070~acl=/bpk-tv/SonySportsTen3HinHDSTB_BTS/WDVLive/*~hmac=66c3fd5ee35bc82c69950a23e3a8d8df525805505028e205c71eb485b010f479",
+      "cookie": "__hdnea__=st=1798258417~exp=1798280017~acl=/bpk-tv/SonySportsTen3HinHDSTB_BTS/WDVLive/*~hmac=2b01de8f6824997dba86379c428dd810c0da012622ffa8cb67a73e39eb987264",
       "keyId": "71719eea0bbb5319a4e854ac52ea7871",
       "key": "752ed8f45c43ed858af4c1716c05241a",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/c063708662593e2a313084f6c0a3f496.png"
