@@ -1,11 +1,11 @@
 {
-  "updatedAt": "29/12/2026, 5:09:57 pm",
+  "updatedAt": "30/12/2026, 12:39:16 am",
   "channels": [
     {
       "id": "ss1h",
       "name": "Star Sports 1 Hindi HD",
       "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd",
-      "cookie": "__hdnea__=st=1798527648~exp=1798549248~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=a2d84f9567db7581992f7cd242f7404fb7a9da2a5acac630af074ce8dc64329c",
+      "cookie": "__hdnea__=st=1798556596~exp=1798578196~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=a56d13a52c074de803ac0bb7c1cc219493ed496abbadf70cdee5e70694590c84",
       "keyId": "400131994b445d8c8817202248760fda",
       "key": "2d56cb6f07a75b9aff165d534ae2bfc4",
       "logo": "https://img.media.jio.com/tvpimages/5/6/301982_1749665314605_l_medium.jpg"
@@ -14,7 +14,7 @@
       "id": "ss1",
       "name": "Star Sports 1 HD",
       "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd",
-      "cookie": "__hdnea__=st=1798527648~exp=1798549248~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=5af72130e951c751f608c7e9a292282fb7249d32a54875e400e667ca2a2acd1e",
+      "cookie": "__hdnea__=st=1798556595~exp=1798578195~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=34e2ff9937085e563e60946fdfbe1535854ba3e3d32cea1305e121eec317e88a",
       "keyId": "965dc2ddb1d85138ad787999a7f30ca5",
       "key": "859695076e67fe961836b564db6d689c",
       "logo": "https://img.media.jio.com/tvpimages/76/32/301981_1749665664018_l_medium.jpg"
@@ -41,7 +41,7 @@
       "id": "ss2h",
       "name": "Star Sports 2 Hindi HD",
       "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/index.mpd",
-      "cookie": "__hdnea__=st=1798529487~exp=1798551087~acl=/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/*~hmac=dc099db960db50fb8f75344ee720128df9b888f9c8c67ff5716f1c701cdbd30d",
+      "cookie": "__hdnea__=st=1798558425~exp=1798580025~acl=/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/*~hmac=39359c12b1687d76955fd6030146bf03070ab53d2bd6480a3d81242a1b1ec9ed",
       "keyId": "bd1ea6a1c1fb5dcdb709434e0826bbc0",
       "key": "f57f22cba32739ce7beb1fab3f3d060b",
       "logo": "https://img.media.jio.com/tvpimages/56/36/301229_1742214332015_l_medium.jpg"
@@ -50,7 +50,7 @@
       "id": "ss2",
       "name": "Star Sports 2 HD",
       "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD2_BTS/WDVLive/index.mpd",
-      "cookie": "__hdnea__=st=1798527648~exp=1798549248~acl=/bpk-tv/Star_Sports_HD2_BTS/WDVLive/*~hmac=1a0cdca2c63642a05b2229157b99cf683dc31e450aa603dbefe46a91a638424d",
+      "cookie": "__hdnea__=st=1798556596~exp=1798578196~acl=/bpk-tv/Star_Sports_HD2_BTS/WDVLive/*~hmac=5308c79b2ee2d9e01c355fe74bc1c6f1e6b3e493efa6ffb85a4e5512a1ed2d4e",
       "keyId": "9457eb90129456fa8ea95e10ba4ac51e",
       "key": "e620a970cea474c491ac78ae71a4d764",
       "logo": "https://img.media.jio.com/tvpimages/41/51/301983_1749666169105_l_medium.jpg"
@@ -59,7 +59,7 @@
       "id": "sony1",
       "name": "Sony Sports 1 HD",
       "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Ten_HD_BTS/WDVLive/index.mpd",
-      "cookie": "__hdnea__=st=1798525830~exp=1798547430~acl=/bpk-tv/SonySportsTen1HDSTB_BTS/WDVLive/*~hmac=e0bc3c9812a72abe45a95d3a2db48a099ae32ea66f63c2293f4ce0337da44664",
+      "cookie": "__hdnea__=st=1798554797~exp=1798576397~acl=/bpk-tv/SonySportsTen1HDSTB_BTS/WDVLive/*~hmac=824b8f567ca82372182e35591d048354b3217674b218b8beb54badd698c93e3f",
       "keyId": "523acf1f55485476817958a62a3f2ed9",
       "key": "52b3cea435ed25d445f9eae4883c7001",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/shows/2026-04-08/2604083372005.jpg?width=700"
@@ -68,7 +68,7 @@
       "id": "sony3",
       "name": "Sony Sports 3 HD",
       "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Ten3_HD_BTS/WDVLive/index.mpd",
-      "cookie": "__hdnea__=st=1798525831~exp=1798547431~acl=/bpk-tv/SonySportsTen3HinHDSTB_BTS/WDVLive/*~hmac=f5e64a3b59d24c118c9596fcac2d28a952c35a1210e9e0bfea1c07c41fad0e86",
+      "cookie": "__hdnea__=st=1798554797~exp=1798576397~acl=/bpk-tv/SonySportsTen3HinHDSTB_BTS/WDVLive/*~hmac=4bb999a4049cfc0091781a5b16b224b4c2df5b07377c9a44c0e6eea4d177feb2",
       "keyId": "71719eea0bbb5319a4e854ac52ea7871",
       "key": "752ed8f45c43ed858af4c1716c05241a",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/c063708662593e2a313084f6c0a3f496.png"
