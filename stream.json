@@ -1,11 +1,11 @@
 {
-  "updatedAt": "1/1/2027, 4:07:38 am",
+  "updatedAt": "1/1/2027, 8:43:53 am",
   "channels": [
     {
       "id": "ss1h",
       "name": "Star Sports 1 Hindi HD",
       "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd",
-      "cookie": "__hdnea__=st=1798744546~exp=1798766146~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=20bd1b508aa2a72fa08816f699677002fe0e8ba43db65ea745141386896012e3",
+      "cookie": "__hdnea__=st=1798759007~exp=1798780607~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=6832e55b8331137b26aea0bcea5b2ece3f4857d58be0e8351ae653d8580eadc3",
       "keyId": "400131994b445d8c8817202248760fda",
       "key": "2d56cb6f07a75b9aff165d534ae2bfc4",
       "logo": "https://img.media.jio.com/tvpimages/5/6/301982_1749665314605_l_medium.jpg"
@@ -14,19 +14,10 @@
       "id": "ss1",
       "name": "Star Sports 1 HD",
       "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd",
-      "cookie": "__hdnea__=st=1798744545~exp=1798766145~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=3273d101734b7388f18337d1b9303d8420a9cec8bb3797f50cf4f23effd30652",
+      "cookie": "__hdnea__=st=1798759007~exp=1798780607~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=c5d7a3bd1731050fa4e019e5145edbfd847a4a9c8185e169952be3e1a75af5b0",
       "keyId": "965dc2ddb1d85138ad787999a7f30ca5",
       "key": "859695076e67fe961836b564db6d689c",
       "logo": "https://img.media.jio.com/tvpimages/76/32/301981_1749665664018_l_medium.jpg"
-    },
-    {
-      "id": "ss1tam",
-      "name": "Star Sports 1 Tamil HD",
-      "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/index.mpd",
-      "cookie": "__hdnea__=st=1779035401~exp=1779057001~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=69451aad52c1e22f88c5457e6869aeed7022ef2828f6741e628dc6d730ec82e1",
-      "keyId": "2272c0bc6b2e5cb090b1f55996e0026c",
-      "key": "943923934de1d5536ab01c67fca8b337",
-      "logo": "https://img.media.jio.com/tvpimages/19/19/302122_1749662923298_l_medium.jpg"
     },
     {
       "id": "ss1tel",
@@ -50,7 +41,7 @@
       "id": "ss2",
       "name": "Star Sports 2 HD",
       "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD2_BTS/WDVLive/index.mpd",
-      "cookie": "__hdnea__=st=1798744546~exp=1798766146~acl=/bpk-tv/Star_Sports_HD2_BTS/WDVLive/*~hmac=a8df01424dfc585e5318ca3f92333970bfa41d985bb47b203a6c851353df04f4",
+      "cookie": "__hdnea__=st=1798759007~exp=1798780607~acl=/bpk-tv/Star_Sports_HD2_BTS/WDVLive/*~hmac=55f735dd7c2064cf02ae7b01bff975c98cc1497b6d0ee9034bf4670a95c70b57",
       "keyId": "9457eb90129456fa8ea95e10ba4ac51e",
       "key": "e620a970cea474c491ac78ae71a4d764",
       "logo": "https://img.media.jio.com/tvpimages/41/51/301983_1749666169105_l_medium.jpg"
@@ -68,7 +59,7 @@
       "id": "sony1",
       "name": "Sony Sports 1 HD",
       "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Ten_HD_BTS/WDVLive/index.mpd",
-      "cookie": "__hdnea__=st=1798742736~exp=1798764336~acl=/bpk-tv/SonySportsTen1HDSTB_BTS/WDVLive/*~hmac=9e6eaeeef49b541bfcf7ade72bec0cb550f91eae10bc25c005786a60bd9f7f52",
+      "cookie": "__hdnea__=st=1798757202~exp=1798778802~acl=/bpk-tv/SonySportsTen1HDSTB_BTS/WDVLive/*~hmac=685d8041532874f6d0b2e6fc37ee1ee291e6b7c840ecf6b4b8e5a7cc197d35b6",
       "keyId": "523acf1f55485476817958a62a3f2ed9",
       "key": "52b3cea435ed25d445f9eae4883c7001",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/shows/2026-04-08/2604083372005.jpg?width=700"
@@ -77,7 +68,7 @@
       "id": "sony3",
       "name": "Sony Sports 3 HD",
       "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Ten3_HD_BTS/WDVLive/index.mpd",
-      "cookie": "__hdnea__=st=1798742736~exp=1798764336~acl=/bpk-tv/SonySportsTen3HinHDSTB_BTS/WDVLive/*~hmac=d1cd2934e17afad4eea723d98b7d82907820f43e220ebc7c496aca46745741b4",
+      "cookie": "__hdnea__=st=1798757202~exp=1798778802~acl=/bpk-tv/SonySportsTen3HinHDSTB_BTS/WDVLive/*~hmac=3d314ea933b8891ba0d70d7f8fc1675eeee647a39e752274ef5780739f50c416",
       "keyId": "71719eea0bbb5319a4e854ac52ea7871",
       "key": "752ed8f45c43ed858af4c1716c05241a",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/c063708662593e2a313084f6c0a3f496.png"
